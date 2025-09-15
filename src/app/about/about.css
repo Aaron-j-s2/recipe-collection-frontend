@@ -1,0 +1,22 @@
+h2, h3 {
+  font-family: 'Poppins', sans-serif;
+}
+
+.lead {
+  color: #555;
+}
+
+ul li {
+  margin-bottom: 8px;
+}
+
+.btn-warning {
+  background-color: #f0ad4e;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+}
+
+.btn-warning:hover {
+  background-color: #ec971f;
+}

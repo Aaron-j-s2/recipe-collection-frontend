@@ -1,0 +1,11 @@
+h4, h5 {
+  font-family: 'Poppins', sans-serif;
+}
+
+.card {
+  border-radius: 10px;
+}
+
+button.btn-warning:hover {
+  background-color: #ec971f;
+}
